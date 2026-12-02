@@ -24,10 +24,10 @@ import { useState } from "react";
             </section>
             <section className="feature-section">
                 <div className="benefit-icons">
-                    <i className="fas fa-hat-chef"></i>
+                    <i className="fas fa-cookie-bite"></i>
                     <h4>Thousandas of Recipes</h4>
                     <hr />
-                    <i className="fas fa-lightning-bolt"></i>
+                    <i className="fas fa-kitchen-set"></i>
                         <h4>Easy & Quick Meals</h4>
                         <hr />
                         <i className="fas fa-heart">
