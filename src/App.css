@@ -1,0 +1,527 @@
+/* GENERAL STYLING */
+
+button,
+input {
+    font: inherit;
+}
+
+/* NAVBAR */
+.header {
+    width: 100%;
+    background: var(--stats-bg);
+    position: relative;
+    z-index: 100;
+}
+
+.nav {
+    max-width: 1200px;
+    min-height: 85px;
+    margin: auto;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--heading);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo i {
+    color: var(--accent);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: var(--heading);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--eyebrow);
+}
+
+.search-recipe {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #4ac350;
+    color: #122013;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search-recipe:hover {
+    background: #a5d66b;
+}
+
+.search-recipe i {
+    margin-right: 8px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--heading);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: #ffffff7e;
+    text-align: left;
+    background-image: linear-gradient(135deg, var(--stats-bg), rgba(255, 255, 255, 0), rgba(232, 243, 255, 0.137)), url("./assets/italian-spaghetti-on-white-plate.jpg");
+    padding: 50px 0 50px 8%;
+    gap: 12px;
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* HERO CONTENT */
+.hero > *:not(.hero-image) {
+    position: relative;
+    z-index: 1;
+}
+
+.hero .eyebrow {
+    color: var(--stats-bg);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 650px;
+    font-size: 35px;
+    line-height: 1.15;
+    color: var(--heading);
+}
+
+.hero .highlight {
+    color: var(--primary-color);
+}
+
+.hero > p:not(.eyebrow) {
+    max-width: 560px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--heading);
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    cursor: pointer;
+    background-color: var(--accent);
+}
+
+ .search-box:hover {
+    background: #a5d66b;
+}
+
+/* BENEFIT SECTION */
+.feature-section {
+    padding: 45px 6%;
+    background: #ffffff;
+}
+
+.benefit-icons {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.benefit-icons i {
+    color: #ad3d3d;
+    font-size: 25px;
+}
+
+.benefit-icons h4 {
+    font-size: 15px;
+    color: #293329;
+}
+
+.benefit-icons hr {
+    display: none;
+}
+
+/* RECIPE SECTION */
+.feature-cards-section {
+    padding: 80px 6%;
+    text-align: center;
+}
+
+.feature-cards-section h2 {
+    font-size: 34px;
+    color: var(--heading);
+    margin-bottom: 15px;
+}
+
+.feature-cards-section > p {
+    color: #777777;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.recipe-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.recipe-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.recipe-card h3 {
+    font-size: 19px;
+    color: var(--heading);
+    padding: 18px 18px 8px;
+}
+
+.recipe-card p {
+    color: var(--heading);
+    font-size: 14px;
+    padding: 0 18px 20px;
+}
+
+
+
+.recipe-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.recipe-details {
+    background: #fff;
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 15px;
+    padding: 25px;
+    position: relative;
+}
+
+.recipe-details img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.recipe-details h2 {
+    font-size: 28px;
+    margin: 20px 0 10px;
+    color: #222;
+}
+
+.recipe-details h3 {
+    margin-top: 25px;
+    color: #333;
+}
+
+.recipe-details p {
+    line-height: 1.7;
+    color: #555;
+}
+
+.recipe-details ul {
+    padding-left: 20px;
+}
+
+.recipe-details li {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #ff7a00;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.close-btn:hover {
+    background: #e56800;
+}
+.filter-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+.filter-buttons button {
+    padding: 10px 22px;
+    border: 1px solid #e5e5e5;
+    border-radius: 25px;
+    background: #fff;
+    color: #444;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.filter-buttons button.active {
+    background: #ff7900;
+    color: #fff;
+    border-color: #ff7900;
+    box-shadow: 0 4px 12px rgba(255, 121, 0, 0.2);
+}
+.filter-buttons button:hover {
+    background: #fff1e6;
+    color: #ff7900;
+    border-color: #ff7900;
+}
+
+
+
+
+
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 900px) {
+    .nav {
+        padding: 0 4%;
+    }
+
+    .nav-menu {
+        gap: 16px;
+    }
+
+    .nav-menu a {
+        font-size: 14px;
+    }
+
+    .search-recipe {
+        padding: 11px 14px;
+    }
+
+    .recipe-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 650px) {
+    .nav {
+        min-height: 75px;
+        padding: 0 5%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+    .logo span {
+      font-size: 20px;
+      font-weight: 100;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 10px 0 15px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 12px 0;
+        font-size: 15px;
+    }
+
+    .search-recipe {
+        display: none;
+    }
+
+    .hero {
+        min-height: 530px;
+        padding: 75px 6%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero > p:not(.eyebrow) {
+        font-size: 15px;
+    }
+
+    .hero input {
+        max-width: 100%;
+    }
+
+    .hero .search {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .benefit-icons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 15px;
+        text-align: center;
+    }
+
+    .benefit-icons h4 {
+        font-size: 13px;
+        margin-top: 10px;
+    }
+
+    .feature-cards-section {
+        padding: 60px 5%;
+    }
+
+    .feature-cards-section h2 {
+        font-size: 28px;
+    }
+
+    .recipe-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .recipe-card img {
+        height: 230px;
+    }
+    .recipe-modal {
+        padding: 10px;
+    }
+
+    .recipe-details {
+        padding: 15px;
+        max-height: 95vh;
+    }
+
+    .recipe-details img {
+        max-height: 230px;
+    }
+
+    .recipe-details h2 {
+        font-size: 22px;
+    }
+    .filter-buttons {
+        justify-content: flex-start;
+        gap: 8px;
+    }
+
+    .filter-buttons button {
+        padding: 9px 16px;
+        font-size: 13px;
+    }
+}
+
+/* SMALL MOBILE SCREENS */
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .hero .eyebrow {
+        font-size: 12px;
+    }
+
+    .benefit-icons {
+        grid-template-columns: 1fr;
+    }
+}

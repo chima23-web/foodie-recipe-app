@@ -1,0 +1,45 @@
+:root {
+    /* Primary Colors */
+    --primary-color: #2d6a4f;
+    --secondary-color: #40916c;
+
+    /* Background Colors */
+    --background-color: #f8f9f6;
+    --white-color: #ffffff;
+
+    /* Text Colors */
+    --text-color: #202820;
+    --muted-color: #6b756d;
+
+    /* Accent Colors */
+    --accent-color: #f4a361;
+    --border-color: #e5e7eb;
+    --primary-color: #FF9500;
+    --stats-bg: #e3e7ed;
+    --text: #475467;
+    --primary-dark: #06152a;
+    --accent: #f55a00;
+    --light: #f1f3f5;
+    --heading: #0b1f3a;
+    --primary: #0b1f3a;
+    --eyebrow: #2f80ed;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+}
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
